@@ -53,7 +53,6 @@ export default function Home() {
             })}
           </motion.div>
         </div>
-        </div>
 
       {/* Festive Fairy Lights */}
       <ChristmasLights />
