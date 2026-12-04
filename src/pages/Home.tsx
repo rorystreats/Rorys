@@ -1,8 +1,7 @@
-import React, { useEffect } from 'react';
-import { motion } from 'motion/react';
-import { Heart, Clock, Truck, MessageCircle, Star, Cookie } from 'lucide-react';
+import { Heart, Clock, Truck, MessageCircle, Star, Cookie, Bell, TreePine, Snowflake } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import { WHATSAPP_NUMBER } from '../data';
+import Snowfall from '../components/Snowfall';
 
 export default function Home() {
   const location = useLocation();
@@ -24,30 +23,33 @@ export default function Home() {
   };
 
   return (
-    <motion.div 
-      initial={{ opacity: 0, y: 20 }}
-      animate={{ opacity: 1, y: 0 }}
-      exit={{ opacity: 0, y: -20 }}
-      transition={{ duration: 0.4 }}
-      className="pt-20"
-    >
-      {/* Announcement Banner */}
-      <Link 
-        to="/menu/celebrations" 
-        className="bg-[#6B1111] text-[#FDFBF7] py-2.5 overflow-hidden flex whitespace-nowrap block hover:bg-[#5a0f0f] transition-colors cursor-pointer"
+    <>
+      <Snowfall />
+      <motion.div 
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        exit={{ opacity: 0, y: -20 }}
+        transition={{ duration: 0.4 }}
+        className="pt-20"
       >
-        <motion.div 
-          animate={{ x: ["0%", "-50%"] }}
-          transition={{ ease: "linear", duration: 80, repeat: Infinity }}
-          className="flex gap-8 pr-8 min-w-max"
-        >
-          {[...Array(10)].map((_, i) => (
-            <span key={i} className="text-sm font-medium tracking-wider uppercase flex items-center gap-8">
-              Happy Diwali! Celebration Boxes Available Now <span className="text-[#FDFBF7]/50 text-xl leading-none">&bull;</span>
-            </span>
-          ))}
-        </motion.div>
-      </Link>
+        {/* Announcement Banner */}
+        <div className="bg-[#6B1111] text-[#FDFBF7] py-2.5 overflow-hidden flex whitespace-nowrap">
+          <motion.div 
+            animate={{ x: ["0%", "-50%"] }}
+            transition={{ ease: "linear", duration: 80, repeat: Infinity }}
+            className="flex gap-8 pr-8 min-w-max"
+          >
+            {[...Array(10)].map((_, i) => {
+              const Icon = i % 3 === 0 ? Bell : i % 3 === 1 ? TreePine : Snowflake;
+              return (
+                <span key={i} className="text-sm font-medium tracking-wider uppercase flex items-center gap-8">
+                  Jingle Bell Collection dropping soon
+                  <Icon className="w-4 h-4 text-[#F3E5AB] shrink-0" strokeWidth={1.75} aria-hidden="true" />
+                </span>
+              );
+            })}
+          </motion.div>
+        </div>
       
       {/* Hero Section */}
       <section className="relative pt-12 pb-20 lg:pt-20 lg:pb-24 overflow-hidden">
