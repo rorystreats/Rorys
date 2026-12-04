@@ -4,6 +4,7 @@ import { Heart, Clock, Truck, MessageCircle, Star, Cookie, Bell, TreePine, Snowf
 import { Link, useLocation } from 'react-router-dom';
 import { WHATSAPP_NUMBER } from '../data';
 import Snowfall from '../components/Snowfall';
+import { ChristmasLights, HeroOrnaments, HollySprig } from '../components/ChristmasDecor';
 
 export default function Home() {
   const location = useLocation();
@@ -52,6 +53,16 @@ export default function Home() {
             })}
           </motion.div>
         </div>
+        </div>
+
+      {/* Festive Fairy Lights */}
+      <ChristmasLights />
+
+      {/* Hero Section */}
+      <section className="relative pt-8 pb-20 lg:pt-12 lg:pb-24 overflow-hidden">
+        <HeroOrnaments />
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(212,175,55,0.10)_0%,transparent_65%)]" />
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
       
       {/* Hero Section */}
       <section className="relative pt-12 pb-20 lg:pt-20 lg:pb-24 overflow-hidden">
