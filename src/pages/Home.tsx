@@ -236,6 +236,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-    </motion.div>
+</motion.div>
+    </>
   );
 }
