@@ -27,7 +27,7 @@ export default function Home() {
 
   return (
     <>
-      <Snowfall/>
+      <Snowfall />
       <motion.div 
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -62,10 +62,6 @@ export default function Home() {
         <HeroOrnaments />
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(212,175,55,0.10)_0%,transparent_65%)]" />
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-      
-      {/* Hero Section */}
-      <section className="relative pt-12 pb-20 lg:pt-20 lg:pb-24 overflow-hidden">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -82,7 +78,7 @@ export default function Home() {
             >
               <img 
                 src="/cookie2.jpg" 
-                alt="cookie2" 
+                alt="Thick gooey chocolate chip cookie breaking apart" 
                 className="object-cover w-full h-full object-center"
                 referrerPolicy="no-referrer"
               />
@@ -93,7 +89,7 @@ export default function Home() {
               Thick, gooey, and unapologetically rich.
             </h1>
             <p className="text-lg md:text-xl text-[#2C1818]/80 mb-10 max-w-2xl leading-relaxed">
-              Experience Pune's most gourmet NYC-style cookies, decadent desserts and authentic tiramisu. Baked fresh, just for you.
+              Experience Pune's most gourmet NYC-style cookies and authentic tiramisu. Baked fresh, just for you.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center w-full sm:w-auto">
               <Link 
@@ -110,7 +106,7 @@ export default function Home() {
               </Link>
             </div>
             <p className="text-xs uppercase tracking-widest text-[#6B1111]/60 mt-8">
-               Cloud Kitchen in Baner, Pune
+              * Cloud Kitchen in Pune
             </p>
           </motion.div>
         </div>
@@ -120,6 +116,7 @@ export default function Home() {
       <section id="craving" className="py-24 bg-[#F5EFE6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
+            <HollySprig className="mb-4" />
             <h2 className="font-['Meow_Script'] text-5xl md:text-6xl text-[#6B1111] mb-6">Not your basic cookie.</h2>
             <p className="text-xl md:text-2xl font-serif leading-relaxed">
               We specialize in NYC-style, stuffed, gooey, chunky cookies. These are not flat. These are tall, thick, and bursting with molten centers.
@@ -152,11 +149,6 @@ export default function Home() {
                   <img src={item.img} alt={item.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" referrerPolicy="no-referrer" />
                 </div>
                 <h3 className="font-serif text-xl mb-3 group-hover:text-[#6B1111] transition-colors">{item.title}</h3>
-                {item.slug === "the-summer-home" && (
-                  <span className="inline-block text-xs uppercase tracking-widest bg-[#6B1111] text-[#FDFBF7] px-3 py-1 rounded-full font-medium mb-3">
-                    Drop of the Month
-                  </span>
-                )}
                 <p className="text-[#2C1818]/70">{item.desc}</p>
                 <p className="text-xs uppercase tracking-widest text-[#6B1111] mt-3 font-medium">Served as a box of two</p>
               </Link>
@@ -169,6 +161,7 @@ export default function Home() {
       <section id="how-to-order" className="py-24 bg-[#FDFBF7] border-t border-[#6B1111]/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
+            <HollySprig className="mb-4" />
             <h2 className="font-['Meow_Script'] text-5xl md:text-6xl text-[#6B1111] mb-4">How to Order</h2>
             <p className="text-xl font-serif text-[#2C1818]/80">Everything is baked fresh, just for you.</p>
           </div>
@@ -177,22 +170,18 @@ export default function Home() {
             {/* Rule 1: Timing */}
             <div className="bg-[#F5EFE6] p-8 rounded-2xl text-center border border-[#6B1111]/10 hover:border-[#6B1111]/30 transition-colors">
               <Clock className="mx-auto text-[#6B1111] mb-6" size={32} strokeWidth={1.5} />
-              <h3 className="font-serif text-xl mb-3">The Art Of Ordering</h3>
+              <h3 className="font-serif text-xl mb-3">48-Hour Pre-Order</h3>
               <p className="text-[#2C1818]/70 text-sm leading-relaxed">
-              01. Browse our menu and pick your favourites. 
-              02. Add to cart 
-              03. Checkout and Pay on Whatsapp
-              04. Give us 24 hours to bake your treats fresh 
-              05. Let the indulgence begin.  
-            </p>
+                Pre-order of 48 hours in advance is a must because everything is baked fresh to order.
+              </p>
             </div>
 
             {/* Rule 2: Delivery & Pickup */}
             <div className="bg-[#F5EFE6] p-8 rounded-2xl text-center border border-[#6B1111]/10 hover:border-[#6B1111]/30 transition-colors">
               <Truck className="mx-auto text-[#6B1111] mb-6" size={32} strokeWidth={1.5} />
-              <h3 className="font-serif text-xl mb-3">How Will The Goods Reach You?</h3>
+              <h3 className="font-serif text-xl mb-3">Delivery & Pickup</h3>
               <p className="text-[#2C1818]/70 text-sm leading-relaxed">
-                We deliver across Pune and PCMC, or you can pick up your order directly from Baner.
+                Available on Saturdays and Sundays for delivery or pickup. We deliver across Pune and PCMC, or pick up your order directly from Baner.
               </p>
             </div>
 
@@ -248,7 +237,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-</motion.div>
+      </motion.div>
     </>
   );
 }
