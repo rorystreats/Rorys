@@ -1,3 +1,5 @@
+import React, { useEffect } from 'react';
+import { motion } from 'motion/react';
 import { Heart, Clock, Truck, MessageCircle, Star, Cookie, Bell, TreePine, Snowflake } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import { WHATSAPP_NUMBER } from '../data';
